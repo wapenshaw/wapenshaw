@@ -29,10 +29,10 @@ I'm interested in AI that helps with the whole loop: understanding dependencies,
 
 <!-- upstream:start -->
 <p>
-  <a href="https://github.com/can1357/oh-my-pi/pull/20807"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/pr-oh-my-pi-20807-dark.svg"><img alt="can1357/oh-my-pi #20807: feat(ai): retire the Copilot premium-request estimate for token-billed accounts" src="../assets/pr-oh-my-pi-20807-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/can1357/oh-my-pi/pull/20806"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/pr-oh-my-pi-20806-dark.svg"><img alt="can1357/oh-my-pi #20806: feat: count GitHub Copilot's server-reported AI credits" src="../assets/pr-oh-my-pi-20806-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/can1357/oh-my-pi/pull/20805"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/pr-oh-my-pi-20805-dark.svg"><img alt="can1357/oh-my-pi #20805: fix(coding-agent,stats): leave a reset fork's copied calls to its parent in stats" src="../assets/pr-oh-my-pi-20805-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/can1357/oh-my-pi/pull/20803"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/pr-oh-my-pi-20803-dark.svg"><img alt="can1357/oh-my-pi #20803: fix(catalog): price Copilot long-context tiers from the row they derive from" src="../assets/pr-oh-my-pi-20803-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/microsoft/winget-pkgs/pull/523636"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/pr-winget-pkgs-523636-dark.svg"><img alt="microsoft/winget-pkgs #523636: New package: Wapenshaw.Farpane version 1.0.2" src="../assets/pr-winget-pkgs-523636-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/edo-zhou/awesome-gpui/pull/16"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/pr-awesome-gpui-16-dark.svg"><img alt="edo-zhou/awesome-gpui #16: Add NuPrint to Applications" src="../assets/pr-awesome-gpui-16-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/zed-industries/awesome-gpui/pull/529"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/pr-awesome-gpui-529-dark.svg"><img alt="zed-industries/awesome-gpui #529: Add NuPrint" src="../assets/pr-awesome-gpui-529-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/danpalmieri/actions-hub-chrome-extension/pull/1"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/pr-actions-hub-chrome-extension-1-dark.svg"><img alt="danpalmieri/actions-hub-chrome-extension #1: feat: support GitHub Enterprise Server" src="../assets/pr-actions-hub-chrome-extension-1-light.svg" width="49%"></picture></a>
 </p>
 <!-- upstream:end -->
 
